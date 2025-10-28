@@ -1,0 +1,8 @@
+fpdf
+pandas
+matplotlib
+requests
+scikit-learn
+numpy
+scipy
+
